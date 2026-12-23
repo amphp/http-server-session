@@ -136,7 +136,7 @@ abstract class SessionStorageTest extends AsyncTestCase
         $request = new Server\Request(
             $this->createMock(Server\Driver\Client::class),
             'GET',
-            Http::createFromString('/')
+            Http::new('/')
         );
 
         if ($sessionId !== null) {
